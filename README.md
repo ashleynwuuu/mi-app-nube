@@ -1,4 +1,3 @@
-# mi-app-nube
 <!DOCTYPE html>
 <html lang="es">
 <head>
